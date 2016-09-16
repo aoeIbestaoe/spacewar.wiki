@@ -1,6 +1,7 @@
 Welcome to the spacewar wiki!
 
 For now: just a note where I want to go with this:
+
 ****************************   v0.1
  Solar systems and planets:
  - look at different systems
